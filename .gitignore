@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build & Store Packages
+dist/
+.vite/
+*.zip
+
+# Environment & Local Config
+.env
+.env.*
+*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

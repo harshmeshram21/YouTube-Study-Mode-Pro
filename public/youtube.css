@@ -1,0 +1,81 @@
+/* YouTube's DOM changes frequently; validate selectors after major YouTube redesigns. */
+body.study-hide-home ytd-browse[page-subtype="home"] ytd-rich-grid-renderer,
+body.study-hide-home ytd-browse[page-subtype="home"] #primary,
+body.study-hide-shorts ytd-reel-shelf-renderer,
+body.study-hide-shorts ytd-rich-section-renderer,
+body.study-hide-shorts a[title="Shorts"],
+body.study-hide-shorts ytd-mini-guide-entry-renderer[aria-label="Shorts"],
+body.study-hide-sidebar #secondary,
+body.study-hide-sidebar #related,
+body.study-hide-comments ytd-comments,
+body.study-hide-endscreens .ytp-endscreen-content {
+  display: none !important;
+}
+
+body.study-hide-home ytd-browse[page-subtype="home"] #contents {
+  display: none !important;
+}
+
+body.study-mode-enabled .study-mode-notice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 32px auto;
+  max-width: 640px;
+  padding: 24px 28px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  background: #11141b;
+  color: #f1f3f7;
+  font: 13px/1.6 Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+  text-align: center;
+}
+
+body.study-mode-enabled .study-mode-notice strong {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+body.study-mode-enabled .study-mode-notice span {
+  color: #9aa3b2;
+}
+
+.study-mode-launch-btn {
+  margin-top: 4px;
+  border: 0;
+  border-radius: 6px;
+  padding: 8px 14px;
+  background: #5e6ad2;
+  color: #fff;
+  font: 600 12px/1 Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+  cursor: pointer;
+}
+
+.study-mode-launch-btn:hover {
+  background: #6d79e2;
+}
+
+.study-mode-notice {
+  display: none;
+}
+
+.study-mode-course-pill {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 9999;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: #11141b;
+  color: #f1f3f7;
+  font: 600 12px/1 Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+}
+
+.study-mode-course-pill:hover {
+  border-color: #5e6ad2;
+  background: #171b24;
+}
